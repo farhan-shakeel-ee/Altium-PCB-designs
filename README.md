@@ -1,1 +1,5 @@
-![PCB Preview](Preview of PCB_Design of DC supply.png)
+# My PCB Project
+
+Preview image:
+
+![Bottom Layer](PCB_image.png)
